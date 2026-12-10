@@ -1,0 +1,5 @@
+*.csv
+*.npz
+*.npy
+results/
+__pycache__/
